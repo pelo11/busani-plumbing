@@ -10,6 +10,7 @@
   $$("[data-address]").forEach(el => (el.textContent = S.address));
   $$("[data-wa]").forEach(el => { el.href = waUrl("Hi Busani, I need a plumber."); el.target = "_blank"; el.rel = "noopener"; });
   $("#reviews-link").href = S.reviewsUrl;
+  $$("[data-rating-date]").forEach(el => (el.textContent = S.ratingDate));
   $("#directions").href = "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(S.address);
 
   // Open / closed now (South African time) and the hours table
@@ -73,6 +74,7 @@
         <h3>${p.label}: do this now</h3>
         <ol>${p.steps.map(s => `<li>${s}</li>`).join("")}</ol>
         ${p.warn ? `<p class="warn"><b>Safety first.</b> ${p.warn}</p>` : ""}
+        <p class="small">General safety tips, not professional advice. If you're unsure, don't touch it. Call instead.</p>
       </div>
       <div class="panel-us">
         <h3>Then let Busani fix it</h3>

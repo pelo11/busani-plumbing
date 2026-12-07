@@ -245,3 +245,18 @@ address svg { width: 20px; height: 20px; color: var(--red); flex: none; margin-t
 .svc-groups > div { background: var(--card); border: 1.5px solid var(--line); border-radius: var(--r); padding: 22px; }
 .svc-groups h3 { font-size: 18px; }
 .svc-groups ul { margin: 0; padding-left: 18px; color: var(--ink-2); }
+.concept-bar { margin: 0; background: #fff4ec; color: #7c2d12; font-size: 13px; text-align: center; padding: 7px 16px; border-bottom: 1px solid #fed7aa; }
+.top-back { margin-left: auto; color: #fff; }
+.legal { padding: 40px 0 64px; }
+.legal h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); }
+.legal h2 { margin-top: 44px; padding-top: 16px; border-top: 1.5px solid var(--line); font-size: 1.5rem; }
+.legal h3 { margin-top: 24px; font-size: 1.1rem; }
+.legal li { margin-bottom: 8px; }
+.legal a { color: var(--red-d); }
+.toc { display: flex; flex-wrap: wrap; gap: 8px 18px; padding: 0; list-style: none; }
+.kv { width: 100%; border-collapse: collapse; margin: 8px 0 16px; font-size: 15px; }
+.kv th, .kv td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); }
+.kv th { width: 38%; font-weight: 650; }
+.foot a { color: #fff; }
+.rated-on { font-size: 13px; color: var(--muted); }
+.alt .kicker { color: var(--red-d); }
