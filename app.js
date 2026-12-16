@@ -15,7 +15,7 @@
 
   // Open / closed now (South African time) and the hours table
   const sa = () => {
-    const p = Object.fromEntries(new Intl.DateTimeFormat("en-ZA", { weekday: "short", hour: "2-digit", minute: "2-digit", hour12: false, timeZone: "Africa/Johannesburg" })
+    const p = Object.fromEntries(new Intl.DateTimeFormat("en-ZA", { weekday: "short", hour: "2-digit", minute: "2-digit", hourCycle: "h23", timeZone: "Africa/Johannesburg" })
       .formatToParts(new Date()).map(x => [x.type, x.value]));
     const day = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(p.weekday);
     return { day, time: `${p.hour.padStart(2, "0")}:${p.minute}` };
